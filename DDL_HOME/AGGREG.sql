@@ -1,8 +1,8 @@
-USE P418_DDL_HOME;
+USE P418_ALL_IN_ONE;
 SELECT
 			[Направление обучения]		=	direction_name,
 			[Количество групп]			=	COUNT(group_id),
-			[Количество студентов]		=	COUNT(student_id)
+			[Количество студентов]		=	COUNT(stud_id)
 FROM		Students, Groups, Directions
 WHERE		direction	=	direction_id
 AND			[group]		=	group_id
@@ -16,7 +16,7 @@ SELECT
 			(SELECT COUNT(group_id) FROM Groups WHERE direction=direction_id),
 			[Количество студентов]		=
 			(
-				SELECT COUNT(student_id)
+				SELECT COUNT(stud_id)
 				FROM Students,Groups
 				WHERE [group]=group_id AND direction=direction_id
 			)
