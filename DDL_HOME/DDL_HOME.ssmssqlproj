@@ -28,8 +28,8 @@
           <FullPath>Check_Functions.sql</FullPath>
         </FileNode>
         <FileNode Name="Check_Procedures.sql">
-          <AssociatedConnectionMoniker />
-          <AssociatedConnSrvName />
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:DESKTOP-OC3R7KS\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>DESKTOP-OC3R7KS\SQLEXPRESS</AssociatedConnSrvName>
           <AssociatedConnUserName />
           <FullPath>Check_Procedures.sql</FullPath>
         </FileNode>
