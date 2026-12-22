@@ -22,8 +22,8 @@
     <LogicalFolder Name="Queries" Type="0" Sorted="true">
       <Items>
         <FileNode Name="Check_Functions.sql">
-          <AssociatedConnectionMoniker />
-          <AssociatedConnSrvName />
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:DESKTOP-OC3R7KS\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>DESKTOP-OC3R7KS\SQLEXPRESS</AssociatedConnSrvName>
           <AssociatedConnUserName />
           <FullPath>Check_Functions.sql</FullPath>
         </FileNode>
@@ -38,6 +38,18 @@
           <AssociatedConnSrvName />
           <AssociatedConnUserName />
           <FullPath>GetNextLearningDay.sql</FullPath>
+        </FileNode>
+        <FileNode Name="GetNYHStartDate.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:DESKTOP-OC3R7KS\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>DESKTOP-OC3R7KS\SQLEXPRESS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>GetNYHStartDate.sql</FullPath>
+        </FileNode>
+        <FileNode Name="GetSHStartDate.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:DESKTOP-OC3R7KS\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>DESKTOP-OC3R7KS\SQLEXPRESS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>GetSHStartDate.sql</FullPath>
         </FileNode>
         <FileNode Name="INSERT_GROUPS.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:DESKTOP-OC3R7KS\SQLEXPRESS:True</AssociatedConnectionMoniker>
@@ -69,11 +81,23 @@
           <AssociatedConnUserName />
           <FullPath>SELECTSCHEDULE.sql</FullPath>
         </FileNode>
+        <FileNode Name="SelectScheduleFor.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:DESKTOP-OC3R7KS\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>DESKTOP-OC3R7KS\SQLEXPRESS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>SelectScheduleFor.sql</FullPath>
+        </FileNode>
         <FileNode Name="SQLFile1.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:DESKTOP-OC3R7KS\SQLEXPRESS:True</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>DESKTOP-OC3R7KS\SQLEXPRESS</AssociatedConnSrvName>
           <AssociatedConnUserName />
           <FullPath>SQLFile1.sql</FullPath>
+        </FileNode>
+        <FileNode Name="SQLFile2.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:DESKTOP-OC3R7KS\SQLEXPRESS:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>DESKTOP-OC3R7KS\SQLEXPRESS</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>SQLFile2.sql</FullPath>
         </FileNode>
       </Items>
     </LogicalFolder>
