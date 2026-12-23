@@ -1,4 +1,4 @@
 SET DATEFIRST 1;
 USE P418_Import;
 
-PRINT dbo.GetNextLearningDay(N'P_418')
+PRINT dbo.GetHolidaysStartDate(2023, 'Пасха');
